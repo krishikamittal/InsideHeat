@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic[email]
+pyjwt
+httpx
+psycopg[binary]
+pytest
+reportlab
+pillow
